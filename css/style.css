@@ -1,0 +1,503 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #2a1a1f;
+}
+
+.hero {
+  background-color: #3a1a22; /* Цвет на случай, если картинка будет грузиться */
+  color: white;
+  text-align: center;
+  padding: 100px 20px 120px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Картинка как фон через HTML */
+.hero-bg-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  filter: brightness(0.45); /* Затемнение картинки, чтобы текст был читаемым */
+}
+
+/* Контент внутри баннера поверх картинки */
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3, .logo {
+  font-family: Georgia, serif;
+}
+
+/* Верхняя полоса */
+.topbar {
+  background: #1c0a10;
+  color: #ddd;
+  font-size: 13px;
+  padding: 8px 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Шапка */
+header {
+  background: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #a51437;
+}
+
+nav a {
+  margin: 0 12px;
+  color: #7a6a70;
+}
+
+nav a.active {
+  color: #a51437;
+  font-weight: bold;
+}
+
+/* Кнопки */
+.btn {
+  display: inline-block;
+  background: #a51437;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  border: none;
+}
+
+.orange {
+  background: #b85a0b;
+}
+
+.white {
+  background: none;
+  border: 2px solid white;
+  padding: 8px 18px;
+}
+
+/* Главный баннер */
+.hero {
+  background: #3a1a22;
+  color: white;
+  text-align: center;
+  padding: 100px 20px 120px;
+}
+
+.badge {
+  background: #b85a0b;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 25px 0 15px 0;
+}
+
+.hero h1 span {
+  color: #e08a30;
+}
+
+.hero p {
+  margin-bottom: 30px;
+}
+
+/* Цифры */
+.stats {
+  background: white;
+  width: 700px;
+  max-width: 90%; /* Чтобы на мобильных не выходило за экран */
+  margin: -70px auto 0 auto; /* Отрицательный отступ поднимает блок на баннер */
+  padding: 25px 0;
+  display: flex;
+  text-align: center;
+  border-radius: 8px 8px 0 0;
+  position: relative;
+  z-index: 10;
+  box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.15); /* Небольшая тень для красоты */
+}
+
+.stats div {
+  width: 25%;
+  color: #7a6a70;
+  font-size: 13px; /* Текст под цифрой сделать чуть аккуратнее */
+}
+
+.stats b {
+  display: block;
+  font-size: 32px;
+  font-family: Georgia, serif;
+  color: #a51437;
+  margin-bottom: 4px;
+}
+
+/* Общие блоки */
+section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.pink {
+  background: #fdf5f5;
+}
+
+section small {
+  color: #a51437;
+  font-weight: bold;
+}
+
+section h2 {
+  font-size: 32px;
+  margin: 5px 0 35px 0;
+}
+
+/* О нас */
+.about {
+  display: flex;
+  gap: 20px;
+}
+
+.about div {
+  flex: 1;
+  background: white;
+  border-top: 4px solid #a51437;
+  padding: 25px;
+  text-align: left;
+}
+
+.about span {
+  font-size: 28px;
+  color: #f2c9d2;
+  font-family: Georgia, serif;
+}
+
+.about h3 {
+  margin: 5px 0;
+}
+
+.about p {
+  color: #7a6a70;
+  margin: 0;
+}
+
+/* Карточки */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  position: relative;
+  text-align: left;
+}
+
+.card-image {
+  position: relative;
+  width: 100%;
+}
+
+.card-image img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card-label {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2;
+  background: #a51437;
+  color: white;
+  padding: 5px 9px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 12px 0 3px 0;
+}
+
+.card .info {
+  color: #7a6a70;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.card .bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Recenzii */
+.reviews {
+  padding: 60px 20px;
+}
+
+.reviews h2 {
+  margin-bottom: 0;
+}
+
+.quote-mark {
+  color: #a51437;
+  font-family: Georgia, serif;
+  font-size: 65px;
+  font-weight: bold;
+  height: 60px;
+  line-height: 1;
+}
+
+.reviews blockquote {
+  max-width: 620px;
+  margin: 10px auto 25px;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.5;
+}
+
+.review-author {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: left;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #a51437;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.review-author strong,
+.review-author span {
+  display: block;
+}
+
+.review-author strong {
+  font-size: 12px;
+}
+
+.review-author span {
+  color: #7a6a70;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+.review-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.review-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e5dce0;
+}
+
+.review-dots .selected {
+  background: #a51437;
+}
+
+/* Galerie */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(2, 160px);
+  gap: 10px;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Левая фотография — на две строки */
+.gallery-left {
+  grid-column: 1;
+  grid-row: 1 / 3;
+}
+
+/* Верхняя фотография по центру */
+.gallery-center-top {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+/* Нижняя фотография по центру */
+.gallery-center-bottom {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+/* Правая фотография — на две строки */
+.gallery-right {
+  grid-column: 3;
+  grid-row: 1 / 3;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  font-family: Georgia, serif;
+  color: #a51437;
+}
+
+/* Таблица */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #1c0a10;
+  color: white;
+  padding: 14px;
+}
+
+td {
+  padding: 12px;
+  height: 40px;
+}
+
+tr:nth-child(even) {
+  background: #fdf5f5;
+}
+
+td.show {
+  background: #fbe3e8;
+  border-left: 3px solid #a51437;
+  border-bottom: 5px solid white;
+  font-weight: bold;
+}
+
+/* Подписка */
+.subscribe {
+  background: #a51437;
+  color: white;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.subscribe h2 {
+  margin: 0 0 5px 0;
+  font-size: 26px;
+}
+
+.subscribe p {
+  margin: 0;
+}
+
+.subscribe form {
+  background: white;
+  padding: 5px;
+  border-radius: 6px;
+}
+
+.subscribe input {
+  box-sizing: border-box;
+    width: 100%;
+}
+
+/* Подвал */
+footer {
+  background: #1c0a10;
+  color: #b9a9ae;
+  text-align: center;
+  padding: 40px 20px 20px 20px;
+}
+
+footer .logo {
+  color: white;
+}
+
+footer .logo span {
+  color: #b85a0b;
+}
+
+footer nav {
+  margin: 20px 0;
+}
+
+footer nav a {
+  color: white;
+}
+
+.copy {
+  border-top: 1px solid #3a2a2e;
+  padding-top: 15px;
+  font-size: 13px;
+}
+
+/* Плавающая кнопка */
+.fixed-btn {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 200;
+  background: #a51437;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
