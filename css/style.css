@@ -501,3 +501,21 @@ footer nav a {
   font-weight: bold;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
+
+/* Bootstrap accordion — stil Cortina */
+.faq .accordion-button:not(.collapsed) {
+  background: #a51437;
+  color: #fff;
+}
+
+.faq .accordion-button:not(.collapsed)::after {
+  filter: brightness(0) invert(1);
+}
+
+.faq .accordion-item {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 18px rgba(42, 26, 31, 0.08);
+}
